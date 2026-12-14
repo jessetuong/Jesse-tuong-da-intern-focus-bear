@@ -2,3 +2,5 @@ debugging_practice.ipynb
 .ipynb_checkpoints/
 data_manipulation_practice.ipynb
 customer_data.csv
+psycopg_to_pandas.py
+psycopg_practice.py
